@@ -1,0 +1,16 @@
+<div class="card-group">
+    <div class="row g-4"> 
+    @for (item of products; track item.id) {
+        <div class="col-3">
+            <div class="card">
+                <img src={{item.image}} class="product-img" alt="...">
+                    <div class="card-body">
+                        <h5 class="card-title-2">{{item.title}}</h5>
+                        <p class="card-text-2">${{item.price}}</p>
+                        <a [routerLink]="['/singleview-list',item.id]">Go to store</a>
+                    </div>
+            </div>
+        </div>
+    }
+    </div>
+</div>    

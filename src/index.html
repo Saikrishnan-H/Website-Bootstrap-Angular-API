@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>NeST Digital</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <style>
+     .carousel-img {
+    height: 500px;
+    object-fit: cover;
+    filter: brightness(70%);
+}
+
+.carousel-caption {
+    bottom: 20%;
+}
+
+.carousel-caption h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.carousel-caption p {
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+.section-title {
+    text-align: center;
+    font-style: italic;
+    color: #0d6efd;
+    margin: 40px 0 20px;
+    font-weight: 600;
+}
+
+.success-card {
+    border: none;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.success-card img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.success-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.25);
+}
+
+.card-text {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+.about-img{
+      width: 100%;
+      height: 500px;
+      object-fit: cover;
+      object-position: center;
+      image-rendering: auto;
+    }
+
+    .about-img-wrapper::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+
+      background: rgba(0, 0, 0, 0.45); 
+    }
+
+    .about-text{
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      color: white;
+      font-size: 3rem;
+      transform: translate(-50%,-50%);
+      text-align: center;
+    }
+
+    b{
+      padding-left: 5%;
+      font-style:inherit ;
+      font-size:50px;
+      color: rgb(0, 5, 103);
+    }
+
+    hr{
+      height: 5px; 
+      border: none; 
+      background:rgb(117, 0, 0) ;
+      opacity:100%;
+      margin-left: 5%;
+      margin-right: 75%;
+    }
+    .mission-p{
+      margin-left: 10%;
+      margin-top: 0%;
+      margin-right: 10%;
+      font-weight:bold ;
+
+    }
+    .service-card {
+    height: 100%;
+    border: none;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.service-card img {
+    height: 350px;
+    object-fit: cover;
+}
+
+.overlay {
+    background: rgba(0, 0, 0, 0.6); /* dark gradient */
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 20px;
+}
+
+.card-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.card-text {
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+    .product-img {
+      height: 180px;
+      object-fit: contain;
+      padding: 10px;
+    }
+  
+    .card-title-2{
+      font-size: small;
+    }
+
+    .card-text-2{
+      font-weight: bold;
+      color: darkred;
+    }
+    .product-card {
+    width: 18rem;      /* normal Bootstrap card size */
+    }
+
+    .product-card img {
+      height: 250px;
+      object-fit: contain;  /* keeps image from stretching */
+    }
+
+
+  </style>
+</head>
+<body>
+  <app-root></app-root>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</html>
